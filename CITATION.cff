@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Rank-Selected Smoothing Transforms: Saturation Rigidity of Bounded Fixed Points and an Atomic Bifurcation"
+authors:
+  - family-names: Wang
+    given-names: Guangyu
+    email: billgywang@gmail.com
+date-released: 2026-07-23
+license: CC-BY-4.0
+type: article
+abstract: >-
+  We introduce and study the rank-selected smoothing transform, a scale-invariant
+  random recursive distributional operator in which summands and their random signs
+  are coupled through the order statistics of a single sample. The central result is
+  a saturation rigidity: any nonzero fixed point with bounded support has selection
+  gain exactly d. The top-atom mass is shown to be an exactly closed one-dimensional
+  coordinate whose positive fixed points number at most two and are born in a
+  saddle-node bifurcation.
